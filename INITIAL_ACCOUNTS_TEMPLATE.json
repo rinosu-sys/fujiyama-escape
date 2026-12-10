@@ -1,0 +1,11 @@
+[
+  {"member_no":1,"username":"haruki","display_name":"はるき","password":"ここに初期パスワードを入力"},
+  {"member_no":2,"username":"aoshi","display_name":"あおし","password":"ここに初期パスワードを入力"},
+  {"member_no":3,"username":"musashi","display_name":"むさし","password":"ここに初期パスワードを入力"},
+  {"member_no":4,"username":"yuma","display_name":"ゆうま","password":"ここに初期パスワードを入力"},
+  {"member_no":5,"username":"ota","display_name":"おおた","password":"ここに初期パスワードを入力"},
+  {"member_no":6,"username":"shota","display_name":"しょうた","password":"ここに初期パスワードを入力"},
+  {"member_no":7,"username":"hukuoka","display_name":"ふくおか","password":"ここに初期パスワードを入力"},
+  {"member_no":8,"username":"kosuke","display_name":"こうすけ","password":"ここに初期パスワードを入力"},
+  {"member_no":9,"username":"rintaro","display_name":"りんたろう","password":"ここに初期パスワードを入力"}
+]

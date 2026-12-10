@@ -1,0 +1,13 @@
+{
+  "name": "fujiyama-escape-online",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "type": "module",
+  "scripts": {
+    "check": "node --check netlify/functions/api.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0"
+  }
+}

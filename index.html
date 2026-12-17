@@ -17,6 +17,18 @@
 /* shared shell */
 #app{min-height:100svh;padding-bottom:calc(85px + env(safe-area-inset-bottom))}.topbar{height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 19px;background:rgba(245,243,237,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30;backdrop-filter:blur(14px)}.brand{display:flex;align-items:center;gap:9px}.brand-mark{width:24px;height:24px;border:1px solid var(--gold);transform:rotate(45deg);position:relative}.brand-mark:after{content:'';position:absolute;inset:5px;border:1px solid var(--gold)}.brand-name{font-family:var(--serif);font-size:19px;letter-spacing:.08em;color:var(--navy)}.top-actions{display:flex;align-items:center;gap:10px}.top-caption{font-size:9px;color:var(--muted);letter-spacing:.12em}.avatar-button{width:34px;height:34px;border:0;border-radius:50%;background:var(--navy);color:#fff;font-size:10px;overflow:hidden;display:grid;place-items:center}.avatar-button img{width:100%;height:100%;object-fit:cover}.menu-button{background:none;border:0;padding:8px;color:var(--navy);font-size:19px}.menu-panel{position:fixed;z-index:50;inset:66px 0 0;background:rgba(13,28,43,.97);color:#fff;padding:22px 24px 100px;overflow:auto;display:none}.menu-panel.open{display:block}.menu-head{font-family:var(--serif);font-size:34px;color:var(--gold2);margin:8px 0 22px}.menu-link{width:100%;padding:16px 3px;border:0;border-bottom:1px solid rgba(255,255,255,.12);background:none;color:#fff;text-align:left;display:flex;justify-content:space-between;align-items:center}.menu-link span:first-child{font-family:var(--serif);font-size:23px;letter-spacing:.04em}.menu-link small{font-size:9px;letter-spacing:.16em;color:rgba(255,255,255,.5)}
 .bottom-nav{position:fixed;z-index:35;bottom:0;left:0;right:0;height:calc(72px + env(safe-area-inset-bottom));padding:8px 7px max(8px,env(safe-area-inset-bottom));background:rgba(250,249,245,.96);backdrop-filter:blur(18px);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-around}.nav-item{border:0;background:none;color:#8a9294;display:flex;flex:1;min-width:0;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:4px 0}.nav-item .nav-ico{font-size:17px;line-height:20px}.nav-item small{font-size:clamp(6px,1.75vw,7.5px);letter-spacing:.025em;line-height:1.12;text-align:center;white-space:normal}.nav-item.active{color:var(--navy)}.nav-item.active .nav-ico{color:var(--gold)}
+/* first-time feature guide */
+.feature-guide-overlay{position:fixed;inset:0;z-index:180;pointer-events:auto;background:rgba(7,18,30,.78)}
+.feature-guide-panel{position:fixed;top:calc(82px + env(safe-area-inset-top));left:14px;right:14px;max-width:440px;margin:0 auto;padding:19px 18px 15px;background:var(--paper);border:1px solid var(--gold);box-shadow:0 18px 55px rgba(0,0,0,.28);pointer-events:auto;color:var(--ink)}
+.feature-guide-kicker{font-size:8px;letter-spacing:.2em;color:var(--gold);font-weight:700}
+.feature-guide-panel h3{font-family:var(--serif);font-weight:500;font-size:27px;line-height:1.1;color:var(--navy);margin:8px 0 8px}
+.feature-guide-panel p{font-size:10px;line-height:1.9;color:#64717a;margin:0}
+.feature-guide-actions{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:15px}
+.feature-guide-step{font-size:8px;letter-spacing:.12em;color:#8b9292;white-space:nowrap}
+.feature-guide-go{border:0;background:var(--navy);color:#fff;padding:12px 14px;font-size:10px;letter-spacing:.04em;min-height:40px}
+.feature-guide-skip{display:block;margin:10px 0 0 auto;padding:5px 2px;border:0;background:transparent;color:#8b9292;font-size:8px;letter-spacing:.08em}
+@media(min-width:700px){.feature-guide-panel{left:auto;right:calc((100vw - min(950px,100vw))/2 + 20px);top:92px}}
+
 /* wish list */
 .wish-intro{background:#fff;border:1px solid var(--line);padding:17px 18px;margin:0 0 15px}.wish-intro p{font-size:10px;line-height:1.9;color:var(--muted);margin:0}.wish-add-button{width:100%;display:flex;align-items:center;gap:13px;text-align:left;padding:16px 17px;background:var(--navy);color:#fff;border:1px solid var(--navy);box-shadow:0 8px 20px rgba(16,32,51,.12);margin:0 0 25px}.wish-add-symbol{width:35px;height:35px;flex:0 0 35px;border:1px solid rgba(215,189,137,.75);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-family:var(--serif);font-size:24px;line-height:1}.wish-add-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:4px}.wish-add-copy strong{font-size:12px;font-weight:500;letter-spacing:.03em}.wish-add-copy small{font-size:8px;letter-spacing:.13em;color:rgba(255,255,255,.63)}.wish-add-arrow{color:var(--gold2);font-size:19px}.wish-feed-head{display:flex;align-items:center;justify-content:space-between;margin:0 0 11px}.wish-feed-head strong{font-family:var(--serif);font-weight:500;font-size:23px;color:var(--navy)}.wish-feed-head small{font-size:8px;letter-spacing:.12em;color:var(--muted)}.wish-post-card{position:relative;background:#fff;border:1px solid var(--line);padding:17px 17px 13px;margin:10px 0;box-shadow:0 3px 12px rgba(16,32,51,.035)}.wish-post-card.admin-can-delete{padding-top:42px}.admin-delete-button{position:absolute;top:8px;right:8px;z-index:4;border:1px solid rgba(183,119,112,.48);background:#fff8f6;color:#96564e;padding:6px 10px;font-size:9px;letter-spacing:.04em}.admin-delete-button:active{background:#f3e5e2}.gallery-tile .admin-delete-button{top:7px;right:7px;bottom:auto;left:auto;inset:7px 7px auto auto;background:rgba(20,40,60,.94);color:#fff;border:1px solid rgba(255,255,255,.45);padding:7px 10px;font-size:9px}.wish-post-text{font-size:12px;line-height:1.95;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}.wish-post-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);margin-top:13px;padding-top:11px}.wish-post-time{font-size:8px;color:#92999a;letter-spacing:.04em}.wish-react-button{display:inline-flex;align-items:center;gap:6px;border:1px solid #d9d1c0;background:#f8f6f1;color:#5a6265;padding:8px 11px;font-size:9px;white-space:nowrap}.wish-react-button.active{border-color:var(--gold);background:#f2eadb;color:var(--navy)}.wish-react-count{font-family:var(--serif);font-size:14px;color:var(--gold);font-weight:600}.wish-empty{background:rgba(255,255,255,.62);border:1px dashed #cfc8b9;text-align:center;padding:28px 18px;color:var(--muted);font-size:10px;line-height:1.9}.wish-empty b{display:block;font-family:var(--serif);font-size:24px;font-weight:400;color:var(--navy);margin-bottom:7px}.wish-loading{padding:20px;text-align:center;color:var(--muted);font-size:10px}
 .page{display:none;animation:fadein .35s ease}.page.active{display:block}@keyframes fadein{from{opacity:.5;transform:translateY(5px)}to{opacity:1;transform:none}}.page-wrap{max-width:950px;margin:0 auto;padding:30px 20px 50px}.section-head{margin:0 0 24px}.section-head .eyebrow{margin-bottom:8px}.section-title{font-family:var(--serif);font-size:42px;line-height:1.04;font-weight:500;letter-spacing:.015em;color:var(--navy);margin:0}.section-jp{font-size:11px;letter-spacing:.13em;color:var(--muted);margin-top:10px}.divider{height:1px;background:var(--line);margin:25px 0}.gold-line{height:1px;background:linear-gradient(90deg,var(--gold),transparent);width:100%;margin:16px 0}.photo-credit{font-size:9px;line-height:1.7;color:#9a9b95;margin-top:8px}.photo-credit a{text-decoration:underline;text-underline-offset:2px}
@@ -238,6 +250,13 @@ const defaultState=()=>({currentMember:null,tripDate:'',home:{kicker:'YAMANAKAKO
 function loadCache(){try{const p=JSON.parse(localStorage.getItem(STORE_KEY)||'null');return p?{...defaultState(),...p}:defaultState();}catch{return defaultState();}}
 let state=loadCache();
 let activePage='home',activeScheduleDay='DAY 01',scrollCount=0,lastScrollY=0,guestMode=false,guestToken='',adminUnlocked=false,adminCode='',adminTargetPage='home',sessionToken=localStorage.getItem(SESSION_KEY)||'',sessionMemberNo=null,isAdmin=false,mustChangePassword=false,currentMission=null,activeDetail=null,detailMapInstance=null,wishPosts=[],wishLoading=false;
+const NEW_FEATURE_GUIDE_KEY_PREFIX='fujiyama_escape_new_feature_guide_v1_member_';
+const NEW_FEATURE_GUIDE_STEPS=[
+ {page:'budget',name:'BUDGET',title:'予算の詳細が見られるように！',body:'費用の項目をタップすると、それぞれの詳細ページが開くよ。金額だけでなく、説明・写真・リンクも確認できるようになったよ。'},
+ {page:'schedule',name:'SCHEDULE',title:'予定をもっと詳しくチェック！',body:'スケジュールのカードを押すと、予定ごとの詳細ページへ。写真やリンク、地図も確認できるよ。'},
+ {page:'wish',name:'WISH LIST',title:'みんなの「やりたい！」を共有！',body:'やりたいことを匿名で投稿できるよ。気になる投稿には「自分もやりたい！」を押してみよう。'}
+];
+let newFeatureGuideActive=false,newFeatureGuideIndex=0;
 let travelMap=null,travelMapMarkerLayer=null,locationPickerMap=null,locationPickerMarker=null,locationPickerSelection=null,pendingGalleryUploads=[],activeLocationPhotoIndex=-1;
 const adminMapInstances=new Map();
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
@@ -267,7 +286,48 @@ function setEntry(){const btn=document.getElementById('enterBtn');if(sessionToke
 function setCloudState(remote){const c=remote.content||{};state.tripDate=c.tripDate||'';const defaults=defaultState();state.home={...defaults.home,...(c.home||{})};state.schedule=Array.isArray(c.schedule)?c.schedule:defaults.schedule;state.budget=Array.isArray(c.budget)?c.budget:defaults.budget;state.accessNote=typeof c.accessNote==='string'?c.accessNote:defaults.accessNote;state.transportNote=typeof c.transportNote==='string'?c.transportNote:defaults.transportNote;state.accessDestination=typeof c.accessDestination==='string'?c.accessDestination:defaults.accessDestination;state.accessAddress=typeof c.accessAddress==='string'?c.accessAddress:defaults.accessAddress;state.accessDestination2=typeof c.accessDestination2==='string'?c.accessDestination2:defaults.accessDestination2;state.accessAddress2=typeof c.accessAddress2==='string'?c.accessAddress2:defaults.accessAddress2;state.checkinTime=typeof c.checkinTime==='string'?c.checkinTime:defaults.checkinTime;state.checkinNote=typeof c.checkinNote==='string'?c.checkinNote:defaults.checkinNote;state.missionBank=Array.isArray(c.missionBank)?c.missionBank:MISSION_BANK;if(guestMode){state.members=[];state.gallery=[];}else{state.members=(remote.members||[]).map(m=>({id:Number(m.id),name:m.name||MEMBER_NAMES[Number(m.id)-1],nickname:m.nickname||'',bio:m.bio||'',favorite:m.favorite||'',lookingForward:m.lookingForward||'',avatar:m.avatar||'',avatarPath:m.avatarPath||''}));state.gallery=(remote.gallery||[]).map(g=>({id:g.id,by:g.by,caption:g.caption,addedAt:g.addedAt,url:g.url,path:g.path,latitude:g.latitude===null||g.latitude===undefined?null:Number(g.latitude),longitude:g.longitude===null||g.longitude===undefined?null:Number(g.longitude),locationLabel:g.locationLabel||''}));saveCache();}}
 async function refreshSharedState(silent=false){try{const remote=await apiCall('get_state',{guest:guestMode},!guestMode);setCloudState(remote);if(!silent&&document.getElementById('app').classList.contains('hidden'))return true;renderAll();if(!guestMode&&sessionToken){loadMission();if(activePage==='wish')loadWishList(true);}return true;}catch(e){if(!silent)toast(e.message);return false;}}
 async function validateSavedSession(){if(!sessionToken){setEntry();return;}try{const r=await apiCall('me');sessionMemberNo=Number(r.profile.id);isAdmin=!!r.isAdmin;mustChangePassword=!!r.mustChangePassword;const p=r.profile;state.members[sessionMemberNo-1]={...state.members[sessionMemberNo-1],...p};await refreshSharedState(true);if(mustChangePassword){setEntry();showChangePassword(true);}else setEntry();}catch{sessionToken='';sessionMemberNo=null;isAdmin=false;localStorage.removeItem(SESSION_KEY);setEntry();}}
-function enterApp(){document.getElementById('entry').classList.add('hidden');document.getElementById('app').classList.remove('hidden');renderAll();showPage('home');if(!guestMode)loadMission();}
+function enterApp(){document.getElementById('entry').classList.add('hidden');document.getElementById('app').classList.remove('hidden');renderAll();showPage('home');if(!guestMode){loadMission();startNewFeatureGuideIfNeeded();}}
+function newFeatureGuideKey(){return NEW_FEATURE_GUIDE_KEY_PREFIX+String(sessionMemberNo||'');}
+function finishNewFeatureGuide(){
+ if(!newFeatureGuideActive)return;
+ try{if(sessionMemberNo)localStorage.setItem(newFeatureGuideKey(),'done');}catch{}
+ newFeatureGuideActive=false;
+ const overlay=document.getElementById('newFeatureGuideOverlay');if(overlay)overlay.remove();
+}
+function renderNewFeatureGuide(){
+ if(!newFeatureGuideActive||guestMode||!sessionToken||!sessionMemberNo)return;
+ if(newFeatureGuideIndex>=NEW_FEATURE_GUIDE_STEPS.length){finishNewFeatureGuide();return;}
+ const step=NEW_FEATURE_GUIDE_STEPS[newFeatureGuideIndex];
+ const target=document.querySelector(`.bottom-nav .nav-item[data-page="${step.page}"]`);
+ if(!target){finishNewFeatureGuide();return;}
+ const rect=target.getBoundingClientRect();
+ const cx=rect.left+rect.width/2,cy=rect.top+rect.height/2;
+ let overlay=document.getElementById('newFeatureGuideOverlay');
+ if(!overlay){overlay=document.createElement('div');overlay.id='newFeatureGuideOverlay';overlay.className='feature-guide-overlay';document.body.appendChild(overlay);}
+ overlay.style.background=`radial-gradient(circle at ${cx}px ${cy}px, transparent 0px, transparent 38px, rgba(7,18,30,.80) 50px)`;
+ overlay.innerHTML=`<section class="feature-guide-panel" role="dialog" aria-modal="true" aria-live="polite"><div class="feature-guide-kicker">NEW FEATURES　/　${step.name}</div><h3>${step.title}</h3><p>${step.body}<br><strong style="color:var(--navy)">下の ${step.name} を押してみよう。</strong></p><div class="feature-guide-actions"><span class="feature-guide-step">STEP ${newFeatureGuideIndex+1} / ${NEW_FEATURE_GUIDE_STEPS.length}</span><button type="button" class="feature-guide-go" id="featureGuideGo">ここを押してみよう　↘</button></div><button type="button" class="feature-guide-skip" id="featureGuideSkip">ガイドを終了する</button></section>`;
+ const go=overlay.querySelector('#featureGuideGo');if(go)go.addEventListener('click',()=>target.click());
+ const skip=overlay.querySelector('#featureGuideSkip');if(skip)skip.addEventListener('click',finishNewFeatureGuide);
+ overlay.onclick=(event)=>{if(event.target.closest('.feature-guide-panel'))return;const r=target.getBoundingClientRect();if(event.clientX>=r.left-8&&event.clientX<=r.right+8&&event.clientY>=r.top-8&&event.clientY<=r.bottom+8)target.click();};
+}
+function startNewFeatureGuideIfNeeded(){
+ if(guestMode||!sessionToken||!sessionMemberNo||newFeatureGuideActive)return;
+ let seen=false;try{seen=localStorage.getItem(newFeatureGuideKey())==='done';}catch{}
+ if(seen)return;
+ newFeatureGuideActive=true;newFeatureGuideIndex=0;
+ window.setTimeout(renderNewFeatureGuide,180);
+}
+function advanceNewFeatureGuide(page){
+ if(!newFeatureGuideActive)return false;
+ const expected=NEW_FEATURE_GUIDE_STEPS[newFeatureGuideIndex]?.page;
+ if(page!==expected)return true;
+ newFeatureGuideIndex++;
+ if(newFeatureGuideIndex>=NEW_FEATURE_GUIDE_STEPS.length){finishNewFeatureGuide();return true;}
+ window.setTimeout(renderNewFeatureGuide,100);
+ return true;
+}
+window.addEventListener('resize',()=>{if(newFeatureGuideActive)renderNewFeatureGuide();});
+
 function enterAsGuest(){openModal('Guest access.',`<p class="modal-note">保護者向け閲覧パスワードを入力してください。</p><form id="guestPasswordForm"><div class="field"><label>GUEST PASSWORD</label><input name="password" type="password" autocomplete="current-password" required autofocus placeholder="ゲスト用パスワード"></div><button class="primary-button" type="submit">ENTER AS GUEST</button></form>`);}
 function leaveGuest(){guestMode=false;guestToken='';state=loadCache();document.getElementById('app').classList.add('hidden');document.getElementById('entry').classList.remove('hidden');setEntry();window.scrollTo({top:0,behavior:'smooth'});}
 function chooseMember(){openModal('Select your member.',`<p class="modal-note">自分の名前を選び、最初に割り当てられたパスワードを入力してください。次回からはログイン状態を保持できます。</p><div class="member-grid" style="margin-top:15px">${state.members.map(m=>`<button class="member-card" data-select-member="${m.id}">${avatarHTML(m)}<strong>${esc(m.nickname||m.name)}</strong><small>MEMBER ${String(m.id).padStart(2,'0')}</small></button>`).join('')}</div>`);}
@@ -446,7 +506,7 @@ document.addEventListener('click',async e=>{
  if(e.target.closest('#addWishBtn')){if(!guestMode)openWishPostForm();return;}
  const wishDelete=e.target.closest('[data-wish-delete]');if(wishDelete){if(!isAdmin||!adminUnlocked||!adminCode)return;if(!confirm('このウィッシュを削除しますか？'))return;wishDelete.disabled=true;try{const result=await doAdminAction('wish_delete',{id:wishDelete.dataset.wishDelete});wishPosts=Array.isArray(result.posts)?result.posts:wishPosts;renderWishList();toast('ウィッシュを削除しました。');}catch(err){wishDelete.disabled=false;toast(err.message);}return;}
  const wishReact=e.target.closest('[data-wish-react]');if(wishReact){if(guestMode||!sessionToken)return;const id=wishReact.dataset.wishReact;wishReact.disabled=true;try{const result=await apiCall('wish_react',{postId:id});wishPosts=Array.isArray(result.posts)?result.posts:wishPosts;renderWishList();}catch(err){wishReact.disabled=false;toast(err.message);}return;}
- const pageBtn=e.target.closest('[data-page]');if(pageBtn){showPage(pageBtn.dataset.page);return;}
+ const pageBtn=e.target.closest('[data-page]');if(pageBtn){if(newFeatureGuideActive){const guideStep=NEW_FEATURE_GUIDE_STEPS[newFeatureGuideIndex];if(pageBtn.dataset.page===guideStep?.page){showPage(pageBtn.dataset.page);advanceNewFeatureGuide(pageBtn.dataset.page);}return;}showPage(pageBtn.dataset.page);return;}
  const select=e.target.closest('[data-select-member]');if(select){loginMember(Number(select.dataset.selectMember));return;}
  const view=e.target.closest('[data-view-member]');if(view){if(guestMode)return;openProfileEditor(Number(view.dataset.viewMember));return;}
  if(e.target.closest('#backToMembers')){chooseMember();return;}
@@ -513,7 +573,7 @@ document.addEventListener('submit',async e=>{
  if(e.target.id==='wishPostForm'){e.preventDefault();const form=e.target;const text=form.elements.text.value.trim();if(!text){toast('投稿内容を入力してください。');return;}const submit=form.querySelector('button[type="submit"]');if(submit)submit.disabled=true;try{const result=await apiCall('wish_post',{text});wishPosts=Array.isArray(result.posts)?result.posts:wishPosts;renderWishList();closeModal();toast('匿名で投稿しました。');}catch(err){if(submit)submit.disabled=false;toast(err.message);}return;}
  if(e.target.id==='guestPasswordForm'){
   e.preventDefault();const form=e.target;const submit=form.querySelector('button[type="submit"]');if(submit)submit.disabled=true;
-  try{const r=await apiCall('guest_login',{password:form.password.value},false);guestToken=r.token;guestMode=true;const loaded=await refreshSharedState(false);if(!loaded)throw new Error('ゲスト用の旅行情報を読み込めませんでした。');closeModal();enterApp();toast('ゲスト（保護者）として閲覧中です。');}
+  try{const r=await apiCall('guest_login',{password:form.password.value},false);guestToken=r.token;guestMode=true;newFeatureGuideActive=false;document.getElementById('newFeatureGuideOverlay')?.remove();const loaded=await refreshSharedState(false);if(!loaded)throw new Error('ゲスト用の旅行情報を読み込めませんでした。');closeModal();enterApp();toast('ゲスト（保護者）として閲覧中です。');}
   catch(err){guestMode=false;guestToken='';toast(err.message);if(submit)submit.disabled=false;}return;
  }
  if(e.target.id==='loginForm'){
